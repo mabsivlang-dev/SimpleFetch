@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake Store API</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="ce5699233cbc0f142250b520d967dff7-removebg-preview.png" alt="" style="width: 100px;">
+    </div>
+    <nav>
+      <ul>
+        <li onclick="filterProducts('all')">Home</li>
+        <li onclick="filterProducts('electronics')">Electronics</li>
+        <li onclick="filterProducts('jewelery')">Jewelry</li>
+        <li onclick="filterProducts('men\'s clothing')">Men's</li>
+        <li onclick="filterProducts('women\'s clothing')">Women's</li>
+      </ul>
+    </nav>
+    <div class="cart-icon" onclick="showCart()">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="filter-section">
+      <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+      <button class="filter-btn" onclick="filterProducts('electronics')">Electronics</button>
+      <button class="filter-btn" onclick="filterProducts('jewelery')">Jewelry</button>
+      <button class="filter-btn" onclick="filterProducts('men\'s clothing')">Men's Clothing</button>
+      <button class="filter-btn" onclick="filterProducts('women\'s clothing')">Women's Clothing</button>
+    </div>
+    
+    <div id="productList">
+       <div class="loading">
+        <i class="fas fa-spinner"></i>
+        <div>Loading amazing products...</div>
+       </div>
+</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
